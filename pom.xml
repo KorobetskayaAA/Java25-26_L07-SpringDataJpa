@@ -10,6 +10,7 @@
     <modules>
         <module>SpringEnvironment</module>
         <module>Users</module>
+        <module>Storage</module>
     </modules>
 
     <properties>
